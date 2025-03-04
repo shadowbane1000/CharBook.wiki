@@ -9,6 +9,7 @@ This is an image of it when closed:
 ![](https://media.githubusercontent.com/media/shadowbane1000/CharBook/refs/heads/main/documentation/wiki_images/Screenshot%202025-03-03%20201346.png)
 And here is an image of it when opened (without the foam and computer).  In the opened position, the right side consists of a large foam area, and the tracking computer on the bottom.  The left side has a small integrated dice tower that can be removed (not yet designed) to allow for additional foam, and another large area for foam.  While the center has a shallow section afor paper.
 ![](https://media.githubusercontent.com/media/shadowbane1000/CharBook/refs/heads/main/documentation/wiki_images/Screenshot%202025-03-03%20201443.png)
+Initial versions will be 3d printed. future versions I may mill out of aluminum.  Whatever I do, I will probably thicken the front and put a 3d relief drawing on there.
 
 Ideas (unsorted as of yet)  Most of these are much higher versions than the first version. I'm basically just vomiting all the ideas out here for later sorting, etc. Only the first 4 or so items are for the first version:
 * Comp: first version of the computer is only able to perform OTA updates and connect to a wifi network.
