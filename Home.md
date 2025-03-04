@@ -7,7 +7,8 @@ It is currently in a prototyping phase.  The cad model is in the repository alon
 
 This is an image of it when closed:
 ![](https://media.githubusercontent.com/media/shadowbane1000/CharBook/refs/heads/main/documentation/wiki_images/Screenshot%202025-03-03%20201346.png)
-And here is an image of it when opened (without the foam and computer).  In the opened position, the right side consists of a large foam area, and the tracking computer on the bottom.  The left side has a small integrated dice tower than ca be removed (not yet designed), and another large area for foam.  While the center has a shallow section for paper.
+And here is an image of it when opened (without the foam and computer).  In the opened position, the right side consists of a large foam area, and the tracking computer on the bottom.  The left side has a small integrated dice tower than ca be removed (not yet designed), and another large area for foam.  While the center has a shallow section afor paper.
+![](https://media.githubusercontent.com/media/shadowbane1000/CharBook/refs/heads/main/documentation/wiki_images/Screenshot%202025-03-03%20201443.png)
 
 Ideas (unsorted as of yet)  Most of these are much higher versions than the first version. I'm basically just vomiting all the ideas out here for later sorting, etc. Only the first 4 or so items are for the first version:
 * Comp: first version of the computer is only able to perform OTA updates and connect to a wifi network.
@@ -32,9 +33,11 @@ Ideas (unsorted as of yet)  Most of these are much higher versions than the firs
 * Comp: If the battery is large, user can charge a phone from the battery.
 * Comp: RFID tags pull up characters by just scanning the tag (on the bottom of the character)
 * Comp: Other tags can do other things?
+* Comp: goes to sleep when it's not deal with user interaction.
+* Comp: opens back up to where it left off once user touches touch screen.
 
-![](https://media.githubusercontent.com/media/shadowbane1000/CharBook/refs/heads/main/documentation/wiki_images/Screenshot%202025-03-03%20201443.png)
 The tracking computer will initially be one of these devices:
 ![Lilygo t5 4.7" epaper](https://lilygo.cc/products/t5-4-7-inch-e-paper-v2-3)
-All features of the device are listed on the [product home page](https://lilygo.cc/products/t5-4-7-inch-e-paper-v2-3), but in essence it has a ESP32S3 with 16MB flash and 8MB PSRAM, an SD card slot, and a battery charger/supply system, oh, and a fairly high resolution 4.7" epaper display.
-To this I will initially be adding a very overkill 10000mAh lipo battery as there is space, and nothing that needs to go in the space.  This can be scaled back based on preferences or cost simply by putting in a different single cell lipo battery. Additionally I will be playing around with the idea of having an RFID reader under the computer to allow it to read [these](https://www.aliexpress.us/item/3256806177426041.html?spm=a2g0o.order_list.order_list_main.10.4b971802FyxDaa&gatewayAdapt=glo2usa)small rfid tags that appear to be the perfect size for the base of D&D scale miniatures.
+All features of the device are listed on the [product home page](https://lilygo.cc/products/t5-4-7-inch-e-paper-v2-3), but in essence it has a ESP32S3 with 16MB flash and 8MB PSRAM, an SD card slot, and a battery charger/supply system, oh, and a fairly high resolution 4.7" epaper display with a touch screen.
+Holes are provided to access the USB port, the SD Card port, and the 3 physical buttons via paperclip.  The buttons could probably be left off, but it might be a pain to reflash a bricked device by having to open the case.
+To this I will initially be adding a very overkill 10000mAh lipo battery as there is space, and nothing that needs to go in the space.  This can be scaled back based on preferences or cost simply by putting in a different single cell lipo battery. Additionally I will be playing around with the idea of having an RFID reader under the computer to allow it to read [these](https://www.aliexpress.us/item/3256806177426041.html?spm=a2g0o.order_list.order_list_main.10.4b971802FyxDaa&gatewayAdapt=glo2usa)small rfid tags that appear to be the perfect size for the base of D&D scale miniatures. This device should be sufficent for most of the ideas above. and battery usage will be minimal due to the epaper display and sleeping the processor.
